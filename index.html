@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PEPE on XRP – Community-Driven Crypto</title>
+  <meta name="description" content="PEPE on XRP is a community-driven crypto project focused on transparency, engagement, and innovation.">
+
+  <style>
+    :root {
+      --bg: #000;
+      --card: #0e0e0e;
+      --text: #e6e9f0;
+      --muted: #7ed957;
+      --accent: #39ff14;
+      --glow: 0 0 30px rgba(57,255,20,0.35);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, sans-serif;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at top, rgba(57,255,20,0.12), transparent 40%),
+        repeating-linear-gradient(
+          90deg,
+          rgba(255,255,255,0.02) 0px,
+          rgba(255,255,255,0.02) 1px,
+          transparent 1px,
+          transparent 80px
+        ),
+        #000;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.2;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* BUTTON */
+    .btn {
+      display: inline-block;
+      padding: 14px 30px;
+      background: var(--accent);
+      color: #000;
+      font-weight: 700;
+      border-radius: 10px;
+      text-decoration: none;
+      box-shadow: var(--glow);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 45px rgba(57,255,20,0.6);
+    }
+
+    /* IMAGE WRAPPER (IMPORTANT) */
+    .img-wrap {
+      max-width: 420px;
+      margin: auto;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--glow);
+    }
+
+    .img-wrap img {
+      object-fit: cover;
+    }
+
+    /* HERO */
+    .hero {
+      display: grid;
+      gap: 50px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        grid-template-columns: 1.1fr 0.9fr;
+      }
+    }
+
+    .hero .img-wrap {
+      max-width: 460px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    /* STATS */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+      gap: 20px;
+      background: var(--card);
+      padding: 30px;
+      border-radius: 16px;
+      border: 1px solid rgba(57,255,20,0.1);
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 20px;
+      margin-top: 5px;
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      gap: 50px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .grid-2 {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+
+    .card {
+      background: var(--card);
+      padding: 30px;
+      border-radius: 18px;
+      border: 1px solid rgba(57,255,20,0.1);
+      text-align: center;
+    }
+
+    .card .img-wrap {
+      max-width: 260px;
+      margin-bottom: 20px;
+    }
+
+    /* GAME */
+    .game-box {
+      text-align: center;
+    }
+
+    .click-target {
+      width: 160px;
+      margin: 25px auto;
+      cursor: pointer;
+      transition: transform 0.1s ease;
+      filter: drop-shadow(0 0 25px rgba(57,255,20,0.6));
+    }
+
+    .click-target:active {
+      transform: scale(1.2);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 50px 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1>Welcome to <br><strong>PEPE on XRP</strong></h1>
+    <p>A community-driven crypto project built on transparency, engagement, and long-term vision.</p>
+    <br>
+    <a href="#community" class="btn">Join the Community</a>
+  </div>
+  <div class="img-wrap">
+    <img src="PEPE 21.jpg" alt="PEPE on XRP Primary Visual">
+  </div>
+</section>
+
+<!-- SUPPORTING HERO -->
+<section>
+  <div class="img-wrap">
+    <img src="PEPE 17.jpg" alt="Brand Reinforcement">
+  </div>
+</section>
+
+<!-- STATS -->
+<section>
+  <div class="stats">
+    <div class="stat"><span>Price</span><strong>$0.0000</strong></div>
+    <div class="stat"><span>Market Cap</span><strong>$0</strong></div>
+    <div class="stat"><span>Volume</span><strong>$0</strong></div>
+    <div class="stat"><span>Contract</span><strong>0x...</strong></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="grid grid-2">
+  <div>
+    <h2>About PEPE on XRP</h2>
+    <p>PEPE on XRP empowers its community through transparent tokenomics and interactive engagement.</p>
+  </div>
+  <div class="img-wrap">
+    <img src="PEPE 10.jpg">
+  </div>
+</section>
+
+<!-- UTILITIES -->
+<section class="grid grid-2">
+  <div class="card">
+    <div class="img-wrap">
+      <img src="PEPE 12.jpg">
+    </div>
+    <h3>Utility One</h3>
+    <p>Real engagement mechanics that strengthen the ecosystem.</p>
+  </div>
+  <div class="card">
+    <div class="img-wrap">
+      <img src="PEPE 18.jpg">
+    </div>
+    <h3>Utility Two</h3>
+    <p>Community-focused features designed for adoption.</p>
+  </div>
+</section>
+
+<!-- TOKENOMICS -->
+<section class="grid grid-2">
+  <div class="img-wrap">
+    <img src="PEPE 14.jpg">
+  </div>
+  <div>
+    <h2>Tokenomics</h2>
+    <ul>
+      <li>40% Community</li>
+      <li>25% Liquidity</li>
+      <li>20% Development</li>
+      <li>15% Marketing</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="grid grid-2">
+  <div>
+    <h2>Roadmap</h2>
+    <p>Phase 1: Launch</p>
+    <p>Phase 2: Utilities</p>
+    <p>Phase 3: Expansion</p>
+    <p>Phase 4: Sustainability</p>
+  </div>
+  <div class="img-wrap">
+    <img src="PEPE 7.jpg">
+  </div>
+</section>
+
+<!-- GAME -->
+<section class="game-box">
+  <h2>🎮 Play & Interact with PEPE on XRP</h2>
+  <p>Entertainment only.</p>
+  <img src="PEPE 2.jpg" class="click-target" id="clicker">
+  <h3>Score: <span id="score">0</span></h3>
+</section>
+
+<!-- COMMUNITY -->
+<section id="community" class="grid grid-2">
+  <div class="img-wrap"><img src="PEPE 6.jpg"></div>
+  <div class="img-wrap"><img src="PEPE 8.jpg"></div>
+  <div>
+    <h2>Join Our Community</h2>
+    <a href="#" class="btn">Telegram</a>
+    <a href="#" class="btn">X (Twitter)</a>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="hero">
+  <div>
+    <h2>Ready to Join PEPE on XRP?</h2>
+    <a href="#" class="btn">Buy PEPE on XRP</a>
+  </div>
+  <div class="img-wrap">
+    <img src="PEPE 15.jpg">
+  </div>
+</section>
+
+<footer>
+  <div class="img-wrap" style="max-width:80px;">
+    <img src="PEPE 16.jpg">
+  </div>
+  <p>This is not financial advice. Cryptocurrency involves risk.</p>
+</footer>
+
+<script>
+  let score = 0;
+  const scoreEl = document.getElementById('score');
+  const clicker = document.getElementById('clicker');
+
+  clicker.addEventListener('click', () => {
+    score++;
+    scoreEl.textContent = score;
+  });
+</script>
+
+</body>
+</html>
